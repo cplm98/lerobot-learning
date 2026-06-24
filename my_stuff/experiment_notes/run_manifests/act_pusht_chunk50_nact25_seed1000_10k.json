@@ -1,0 +1,29 @@
+{
+  "name": "act_pusht_chunk50_nact25_seed1000_10k",
+  "status": "complete",
+  "experiment": {
+    "dataset_repo_id": "lerobot/pusht",
+    "policy_type": "act",
+    "device": "mps",
+    "seed": 1000,
+    "batch_size": 8,
+    "steps": 10000,
+    "eval_episodes": 50,
+    "eval_batch_size": 1,
+    "policy": {
+      "chunk_size": 50,
+      "n_action_steps": 25
+    }
+  },
+  "paths": {
+    "train_dir": "outputs/train/act_pusht_chunk50_nact25_seed1000_10k",
+    "checkpoint": "outputs/train/act_pusht_chunk50_nact25_seed1000_10k/checkpoints/010000/pretrained_model",
+    "eval_dir": "outputs/eval/2026-06-23/06-25-46_act_pusht_chunk50_nact25_seed1000_10k",
+    "eval_info": "outputs/eval/2026-06-23/06-25-46_act_pusht_chunk50_nact25_seed1000_10k/eval_info.json"
+  },
+  "commands": {
+    "train": "lerobot-train --dataset.repo_id=lerobot/pusht --policy.type=act --policy.device=mps --output_dir=outputs/train/act_pusht_chunk50_nact25_seed1000_10k --job_name=act_pusht_chunk50_nact25_seed1000_10k --batch_size=8 --steps=10000 --save_freq=10000 --seed=1000 --wandb.enable=false --policy.push_to_hub=false --policy.chunk_size=50 --policy.n_action_steps=25",
+    "eval": "lerobot-eval --policy.path=outputs/train/act_pusht_chunk50_nact25_seed1000_10k/checkpoints/010000/pretrained_model --env.type=pusht --eval.n_episodes=50 --eval.batch_size=1 --eval.use_async_envs=false --policy.device=mps --seed=1000 --output_dir=outputs/eval/2026-06-23/06-25-46_act_pusht_chunk50_nact25_seed1000_10k",
+    "summarize": "/Users/connormoore/miniforge3/envs/lerobot/bin/python my_stuff/summarize_experiment.py --checkpoint=outputs/train/act_pusht_chunk50_nact25_seed1000_10k/checkpoints/010000/pretrained_model --eval-info=outputs/eval/2026-06-23/06-25-46_act_pusht_chunk50_nact25_seed1000_10k/eval_info.json"
+  }
+}

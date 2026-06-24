@@ -1,0 +1,44 @@
+{
+  "description": "Small ACT PushT sweep. Edit or copy this file before running longer experiments.",
+  "defaults": {
+    "dataset_repo_id": "lerobot/pusht",
+    "policy_type": "act",
+    "device": "mps",
+    "seed": 1000,
+    "batch_size": 8,
+    "steps": 10000,
+    "eval_episodes": 50,
+    "eval_batch_size": 1
+  },
+  "experiments": [
+    {
+      "name": "act_pusht_chunk25_nact10_seed1000_10k",
+      "policy": {
+        "chunk_size": 25,
+        "n_action_steps": 10
+      }
+    },
+    {
+      "name": "act_pusht_chunk50_nact10_seed1000_10k",
+      "policy": {
+        "chunk_size": 50,
+        "n_action_steps": 10
+      }
+    },
+    {
+      "name": "act_pusht_chunk50_nact25_seed1000_10k",
+      "policy": {
+        "chunk_size": 50,
+        "n_action_steps": 25
+      }
+    },
+    {
+      "name": "act_pusht_chunk50_temporal_seed1000_10k",
+      "policy": {
+        "chunk_size": 50,
+        "n_action_steps": 1,
+        "temporal_ensemble_coeff": 0.01
+      }
+    }
+  ]
+}

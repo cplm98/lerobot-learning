@@ -1,0 +1,6 @@
+step,n_episodes,pc_success,avg_sum_reward,avg_max_reward,checkpoint,eval_info
+10000,50,2.0,51.71374772036087,0.40103360085363204,outputs/train/act_pusht_chunk50_nact10_seed1000_50k/checkpoints/010000/pretrained_model,outputs/eval/checkpoint_progress/act_pusht_chunk50_nact10_seed1000_50k/010000/eval_info.json
+20000,50,22.0,74.07061307047546,0.6588665965774494,outputs/train/act_pusht_chunk50_nact10_seed1000_50k/checkpoints/020000/pretrained_model,outputs/eval/checkpoint_progress/act_pusht_chunk50_nact10_seed1000_50k/020000/eval_info.json
+30000,50,10.0,94.53461890495238,0.6392698029597967,outputs/train/act_pusht_chunk50_nact10_seed1000_50k/checkpoints/030000/pretrained_model,outputs/eval/checkpoint_progress/act_pusht_chunk50_nact10_seed1000_50k/030000/eval_info.json
+40000,50,8.0,90.9118592546759,0.5587954061148582,outputs/train/act_pusht_chunk50_nact10_seed1000_50k/checkpoints/040000/pretrained_model,outputs/eval/checkpoint_progress/act_pusht_chunk50_nact10_seed1000_50k/040000/eval_info.json
+50000,50,14.000000000000002,110.86517908140779,0.6739879410976082,outputs/train/act_pusht_chunk50_nact10_seed1000_50k/checkpoints/050000/pretrained_model,outputs/eval/checkpoint_progress/act_pusht_chunk50_nact10_seed1000_50k/050000/eval_info.json

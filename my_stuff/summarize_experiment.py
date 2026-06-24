@@ -70,13 +70,11 @@ def main():
     parser.add_argument(
         "--checkpoint",
         type=Path,
-        default=Path("outputs/train/act_pusht_smoke/checkpoints/001000/pretrained_model"),
         help="Path to a saved pretrained_model checkpoint directory.",
     )
     parser.add_argument(
         "--eval-info",
         type=Path,
-        default=Path("outputs/eval/2026-06-21/15-53-36_pusht_act/eval_info.json"),
         help="Path to eval_info.json.",
     )
     parser.add_argument(
